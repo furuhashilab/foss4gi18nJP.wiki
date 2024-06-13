@@ -6,7 +6,6 @@
 
 ## 作業手順概要
 
-
 ## Transifexのアカウント登録
 アカウントがない場合は、Transifexでアカウントを作成する必要があります。
 
@@ -24,12 +23,12 @@
 
 ## 日本語翻訳作業
 ###ページ指定して翻訳候補を絞る場合
-1.QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の**翻訳**を選択します。
-2.「リソースを選択」のページに移動したら、左上の検索ボックスに翻訳したいサイトのURLを入力して検索します。その際、URLを「site/getinvolved/translated.html」→「site_getinvolved_translated」に変換します。
-3.翻訳するリソースをクリックすると、右側に翻訳エディタが開きます。
-4.上部分の未翻訳部分を選択し、下部分のエディタに対応文する翻訳を入力します。
-5.各セグメントを翻訳し、「翻訳を保存」ボタンをクリックして保存します。
-6.右側の履歴に自分の翻訳文が反映されたら、「Save Translation」ボタンをクリックして保存します。
+1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の**翻訳**を選択します。
+2. 「リソースを選択」のページに移動したら、左上の検索ボックスに翻訳したいサイトのURLを入力して検索します。その際、URLを「site/getinvolved/translated.html」→「site_getinvolved_translated」に変換します。
+3. 翻訳するリソースをクリックすると、右側に翻訳エディタが開きます。
+4. 上部分の未翻訳部分を選択し、下部分のエディタに対応文する翻訳を入力します。
+5. 各セグメントを翻訳し、「翻訳を保存」ボタンをクリックして保存します。
+6. 右側の履歴に自分の翻訳文が反映されたら、「Save Translation」ボタンをクリックして保存します。
 
 ###指定テキストを翻訳する場合
 1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の**翻訳**を選択します。
@@ -38,7 +37,7 @@
 後の手順は上記の3-5と同じなので、参照してください。
 
 ##参考資料
-[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)
+出典: QGIS Development Team. (2022). *QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)*. Retrieved from [https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)
 [Transifexのウェブサイト](https://www.transifex.com/)
 [JSGI2.0の解説　用語集]("https://www.gsi.go.jp/GIS/stdind/stdindpdf/jsgi_inst.pdf")
 
