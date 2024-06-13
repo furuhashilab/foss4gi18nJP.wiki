@@ -1,1 +1,1 @@
-hoge
+* [QGIS Documentation 日本語翻訳作業マニュアル 2024](https://github.com/furuhashilab/foss4gi18nJP/wiki/QGIS-Documentation-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%BF%BB%E8%A8%B3%E4%BD%9C%E6%A5%AD%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB-2024)
