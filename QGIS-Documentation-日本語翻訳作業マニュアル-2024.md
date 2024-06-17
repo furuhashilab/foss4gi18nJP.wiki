@@ -74,6 +74,8 @@ Geospatial Information Authority of Japan. (n.d.). *JSGI2.0の解説　用語集
 **Q1.翻訳の際に、画面右側に(赤い丸で囲ってあるところ)用語集が表示されるのですがこれはこの用語を必ず使用しなければならないのでしょうか。**
 
 **A.** 内容を見てみて妥当なら用語集のテキストを利用してください。
+![image](https://github.com/furuhashilab/foss4gi18nJP/assets/109644794/29aad348-080b-4104-a002-c59c89858ece)
+
 
 ## [翻訳の"提案"とは？]
 
