@@ -67,7 +67,6 @@ Geospatial Information Authority of Japan. (n.d.). *JSGI2.0の解説　用語集
 
 
 ## FAQ こんなときどうする？
-```markdown
 ここで筆者が質問したこととその回答を紹介します。
 
 ## [用語集の利用について]
@@ -100,6 +99,4 @@ Geospatial Information Authority of Japan. (n.d.). *JSGI2.0の解説　用語集
 
 **A.** 例示のものは特殊ケースです。ref: のあとの部分は文書の他の部分に対する参照なので翻訳してはいけません。
 [ここ](https://docs.qgis.org/3.34/ja/docs/documentation_guidelines/do_translations.html)の4.2.3あたりに説明があります。
-[ここ](https://docs.qgis.org/3.34/ja/docs/documentation_guidelines/do_translations.html#summary-rules-for-translation)の4.2.4翻訳ルールのまとめを参照してください。
-```
 
