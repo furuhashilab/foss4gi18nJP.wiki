@@ -53,7 +53,7 @@
 後の手順は上記と同じなので、参照してください。
 
 
-##　参考資料
+## 参考資料
 参考リンク:
 
 1. [QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)
