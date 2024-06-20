@@ -2,6 +2,7 @@
 
 ## このマニュアルの目的
 このマニュアルでは、授業で行う[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)の翻訳を[Transifex](https://www.transifex.com/)を使って行う方法について説明します。
+詳しくはこのドキュメントのに書いてあります！一度目を通しておいてください。
 
 
 ## 作業手順概要
