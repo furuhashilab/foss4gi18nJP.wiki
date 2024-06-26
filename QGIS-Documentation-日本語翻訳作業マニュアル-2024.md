@@ -2,7 +2,7 @@
 
 ## このマニュアルの目的
 このマニュアルでは、授業で行う[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)の翻訳を[Transifex](https://www.transifex.com/)を使って行う方法について説明します。
-詳しくはこのドキュメントに書いてあります！一度目を通しておいてください。
+詳しくはこの[QGIS翻訳マニュアル](https://www.qgis.org/ja/site/getinvolved/translate.html#becoming-translator)に書いてあります！一度目を通しておいてください。
 
 
 ## 作業手順概要
@@ -40,6 +40,10 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 
 
 ## 日本語翻訳作業
+翻訳作業を進めるときは、以下のルールに従ってください！
+[JTF日本語標準スタイルガイド](https://www.jtf.jp/pdf/jtf_style_guide.pdf)
+![翻訳文章ルール](D:\OneDrive\画像\スクリーンショット\スクリーンショット 2024-06-27 070729.png)
+
 
 ### ページ指定して翻訳候補を絞る場合
 1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の「翻訳」を選択します。
