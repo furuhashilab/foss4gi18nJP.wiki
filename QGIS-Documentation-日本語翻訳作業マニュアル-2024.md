@@ -44,7 +44,7 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 [JTF日本語標準スタイルガイド](https://www.jtf.jp/pdf/jtf_style_guide.pdf)
 
 ![スクリーンショット 2024-06-27 071443](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/7603c829-789a-4085-9d93-1eebc0ae6beb)
-D:\OneDrive\画像\スクリーンショット\スクリーンショット 2024-06-27 071431.png
+
 ![スクリーンショット 2024-06-27 071431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/95917361-4f7f-4cd6-9885-2a67bf526bc3)
 
 
