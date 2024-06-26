@@ -42,8 +42,8 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 ## 日本語翻訳作業
 翻訳作業を進めるときは、以下のルールに従ってください！
 [JTF日本語標準スタイルガイド](https://www.jtf.jp/pdf/jtf_style_guide.pdf)
-![翻訳文章ルール](D:\OneDrive\画像\スクリーンショット\スクリーンショット 2024-06-27 070729.png)
 
+![スクリーンショット 2024-06-27 071431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/95917361-4f7f-4cd6-9885-2a67bf526bc3)
 
 ### ページ指定して翻訳候補を絞る場合
 1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の「翻訳」を選択します。
