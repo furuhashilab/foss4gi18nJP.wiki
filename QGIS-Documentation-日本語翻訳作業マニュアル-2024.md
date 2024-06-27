@@ -38,17 +38,6 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 4. 承認を待ちます。承認が進まない場合は、先生に伝えてください。
 
 
-
-## 日本語翻訳作業
-翻訳作業を進めるときは、以下のルールに従ってください！
-[JTF日本語標準スタイルガイド](https://www.jtf.jp/pdf/jtf_style_guide.pdf)
-
-
-![スクリーンショット 2024-06-27 071431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/95917361-4f7f-4cd6-9885-2a67bf526bc3)
-
-![スクリーンショット 2024-06-27 071443](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/7603c829-789a-4085-9d93-1eebc0ae6beb)
-
-
 ### ページ指定して翻訳候補を絞る場合
 1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の「翻訳」を選択します。
 2. 「リソースを選択」のページに移動したら、左上の検索ボックスに翻訳したいサイトのURLを入力して検索します。その際、URLを「site/getinvolved/translated.html」→「site_getinvolved_translated」に変換します。
@@ -63,6 +52,16 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 2. 「リソースを選択」のページに移動したら、左下の「全リソース」をクリックします。
 3. 次のページで、左上の検索ボックスにコピーした原文を貼り付け、検索します。
 後の手順は上記と同じなので、参照してください。
+
+## 日本語翻訳作業
+翻訳作業を進めるときは、以下のルールに従ってください！
+[JTF日本語標準スタイルガイド](https://www.jtf.jp/pdf/jtf_style_guide.pdf)
+
+
+![スクリーンショット 2024-06-27 071431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/95917361-4f7f-4cd6-9885-2a67bf526bc3)
+
+![スクリーンショット 2024-06-27 071443](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/7603c829-789a-4085-9d93-1eebc0ae6beb)
+
 
 
 ## 参考資料
