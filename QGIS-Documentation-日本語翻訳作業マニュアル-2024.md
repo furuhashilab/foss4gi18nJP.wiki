@@ -5,45 +5,75 @@
 詳しくはこの[QGIS翻訳マニュアル](https://www.qgis.org/ja/site/getinvolved/translate.html#becoming-translator)に書いてあります！一度目を通しておいてください。
 
 
+
 ## 作業手順概要
 [QGIS](https://qgis.org/ja/site/)はオープンソースのGISソフトウェアで、多言語対応(Internationalization,通称i18n)を目指しています。今回使用するTransifexは翻訳管理プラットフォームで、多くのオープンソースプロジェクトで使用されています。
 
 
-## Transifexのアカウント登録
+
+## Transifexのアカウント登録・QGISプロジェクトへの参加
 
 アカウントがない場合は、Transifexでアカウントを作成する必要があります。
+
 ![スクリーンショット 2024-06-27 093910](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/67b8a4e7-890b-4eda-8b42-93c9a9e09fed)
 
 1. [Transifexのウェブサイト](https://www.transifex.com/)にアクセスします。
-2. 「Sign Up」ボタンをクリックし、必要な情報を入力してアカウントを作成します。Googleアカウントを使うこともできます。
+2. 「Sign Up」ボタンをクリックし、必要な情報を入力してアカウントを作成します。Googleアカウントを使うこともできます。GitHub アカウントを紐づけると、ビジネスアカウントメールでなくてもなんとか切り抜けられます。
+
 3. 作成後、メールアドレスの確認を行います。
 ※ビジネスアカウント版有料アカウントに誘導される場合があるので、その対処方法を以下に書いてあります。
 
 
 
-### Sign up チェック項目
-Trasifexの新規アカウント作成時にどうしてもビジネスアカウント作成を要求される場合は下記の項目をクリアしているか確認してください！
+### GMailアカウントを使用する場合のSign up 注意項目
+始めてアカウント登録するときに、躓きやすい場所をくわしくまとめています！2024年現在の情報なので、最新の状況を確認しつつ参考にしてください！
+
+
 
 * なるべく大学のWi-Fiではなく自宅のIPアドレス（自宅Wi-Fi or mobile data通信）から登録作業を行ってください。
-* Gmailアカウントなどの、個人アカウントを使用します。
-![スクリーンショット 2024-06-27 092025](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/1f2befdc-a754-47ab-978a-d495bce4e614)
-* 組織名を問われた場合には「既存の組織に所属している」選択肢を選び、「QGIS」を選択したり「QGIS Desktop」等のプロジェクトに参加申請します。
-![スクリーンショット 2024-06-27 092218](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/73ad89e8-b394-4238-9640-13d38c6d3b68)
-![スクリーンショット 2024-06-27 092250](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/a71c23be-97dd-439a-9e1c-8cc573d77529)
-![スクリーンショット 2024-06-27 092304](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/f8329089-8211-40a7-a2d8-c3039dbddd0f)
-![スクリーンショット 2024-06-27 092318](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/c85af4f1-3058-4a28-9a22-7f4a4d03d980)
-* 認証メールでアカウント認証したあとに、Projectに参加申請しないとリクエストが送られないので、要確認です。
-![スクリーンショット 2024-06-27 092431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/36f7c803-1a17-49ee-afaf-513bc73ef7ea)
+
+* Gmailアカウントなどの、個人アカウントを使用します。Trasifexの新規アカウント作成時にビジネスアカウント作成を要求される場合は下記の図のように「**click here**」（＝既存の組織に所属している」の選択肢）を必ず選択してください。オープンソースの翻訳プロジェクトに参加する場合は、普通のGmailアカウントで無料登録できます。
 * GitHub アカウントを紐づけると、ビジネスアカウントメールでなくてもなんとか切り抜けられます。
+
+
+![スクリーンショット 2024-06-27 092025](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/9211b00d-2caa-4f99-9f6f-50528997419d)
+
+![スクリーンショット 2024-06-27 092218](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/43497786-2f8b-4052-acdb-c2c0758ce9a4)
+
+
+*クリックすると、参加組織を選択する画面に移動します。 検索窓から「QGIS Documantation」等のプロジェクトを検索します。
+
+![スクリーンショット 2024-06-27 092250](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/a484a92d-65be-48aa-85b1-761596542d51)
+
+
+*QGIS Documantationを選択してください！
+
+![スクリーンショット 2024-06-27 092304](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/d2460014-cd2c-42a8-a64f-77b494167878)
+
+
+*QGISプロジェクトに参加します。
+
+![スクリーンショット 2024-06-27 092318](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/72294a94-4a0e-445a-af37-b2408fa480a6)
+
+
+*言語を選択してください。
+
+![スクリーンショット 2024-06-27 092421](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/19d6f119-d07f-4457-8c4f-408aef834c99)
+
+
+* リクエストが承認されるのを待ってください。認証メールでアカウント認証したあとに、Projectに参加申請しないとリクエストが送られないので、要確認です。
+
+![スクリーンショット 2024-06-27 092431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/f0e0f6d0-e010-42b7-93d9-a7483f700b52)
+
+
+
 
 ## QGISプロジェクトへの参加
 
-次に、QGISの翻訳プロジェクトに参加します。
+次に、QGISの翻訳プロジェクトに参加します。プロジェクトを選択し、右下の「JOIN THIS PROJECT」を選択してください。
 
-1. Transifexにログインします。
-2. 「Explore Projects」をクリックし、「QGIS」を検索します。
-3. 「QGIS」プロジェクトページで、「QGIS documentation」を選択し、「Join Team」をクリックし、翻訳したい言語（今回はJapanese）を選択します。
-4. 承認を待ちます。承認が進まない場合は、先生に伝えてください。
+![スクリーンショット 2024-06-27 092443](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/b97a99b5-cfde-44ba-a6dc-d531c3f1d56a)
+
 
 
 ### ページ指定して翻訳候補を絞る場合
@@ -55,11 +85,15 @@ Trasifexの新規アカウント作成時にどうしてもビジネスアカウ
 6. 右側の履歴に自分の翻訳文が反映されたら、「Save Translation」ボタンをクリックして保存します。
 
 
+
 ### 指定テキストを翻訳する場合
 1. QGISプロジェクトページに移動し、「QGIS documentation」を開き、右上の「翻訳」を選択します。
 2. 「リソースを選択」のページに移動したら、左下の「全リソース」をクリックします。
 3. 次のページで、左上の検索ボックスにコピーした原文を貼り付け、検索します。
 後の手順は上記と同じなので、参照してください。
+
+
+
 
 ## 日本語翻訳作業
 翻訳作業を進めるときは、以下のルールに従ってください！
@@ -90,6 +124,7 @@ QGIS Development Team. (2022). *QGIS Desktopユーザーガイド/マニュア�
 Transifex Development Team. (n.d.). *Transifexのウェブサイト*. Retrieved from [https://www.transifex.com/](https://www.transifex.com/)
 
 Geospatial Information Authority of Japan. (n.d.). *JSGI2.0の解説　用語集*. Retrieved from [https://www.gsi.go.jp/GIS/stdind/stdindpdf/jsgi_inst.pdf](https://www.gsi.go.jp/GIS/stdind/stdindpdf/jsgi_inst.pdf)
+
 
 
 ## FAQ こんなときどうする？
