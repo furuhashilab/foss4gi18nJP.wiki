@@ -12,21 +12,30 @@
 ## Transifexのアカウント登録
 
 アカウントがない場合は、Transifexでアカウントを作成する必要があります。
+![スクリーンショット 2024-06-27 093910](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/67b8a4e7-890b-4eda-8b42-93c9a9e09fed)
 
 1. [Transifexのウェブサイト](https://www.transifex.com/)にアクセスします。
 2. 「Sign Up」ボタンをクリックし、必要な情報を入力してアカウントを作成します。Googleアカウントを使うこともできます。
 3. 作成後、メールアドレスの確認を行います。
 ※ビジネスアカウント版有料アカウントに誘導される場合があるので、その対処方法を以下に書いてあります。
 
+![Uploading スクリーンショット 2024-06-27 091941.png…]()
+
 
 ### Sign up チェック項目
 Trasifexの新規アカウント作成時にどうしてもビジネスアカウント作成を要求される場合は下記の項目をクリアしているか確認してください！
 
-* Gmailアカウントなどの、個人アカウントを使用する。
-* なるべく大学ではなく自宅のIPアドレスから登録作業を行う
-* 組織名を問われた場合には「既存の組織に所属している」選択肢を選び、「QGIS」を選択したり「QGIS Desktop」等のプロジェクトに参加申請する
-* GitHub アカウントを紐づけると、ビジネスアカウントメールでなくてもなんとか切り抜けられる
-* 認証メールでアカウント認証したあとに、Projectに参加申請しないとリクエストが送られない。
+* なるべく大学のWi-Fiではなく自宅のIPアドレス（自宅Wi-Fi or mobile data通信）から登録作業を行ってください。
+* Gmailアカウントなどの、個人アカウントを使用します。
+![スクリーンショット 2024-06-27 092025](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/1f2befdc-a754-47ab-978a-d495bce4e614)
+* 組織名を問われた場合には「既存の組織に所属している」選択肢を選び、「QGIS」を選択したり「QGIS Desktop」等のプロジェクトに参加申請します。
+![スクリーンショット 2024-06-27 092218](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/73ad89e8-b394-4238-9640-13d38c6d3b68)
+![スクリーンショット 2024-06-27 092250](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/a71c23be-97dd-439a-9e1c-8cc573d77529)
+![スクリーンショット 2024-06-27 092304](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/f8329089-8211-40a7-a2d8-c3039dbddd0f)
+![スクリーンショット 2024-06-27 092318](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/c85af4f1-3058-4a28-9a22-7f4a4d03d980)
+* 認証メールでアカウント認証したあとに、Projectに参加申請しないとリクエストが送られないので、要確認です。
+![スクリーンショット 2024-06-27 092431](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/36f7c803-1a17-49ee-afaf-513bc73ef7ea)
+* GitHub アカウントを紐づけると、ビジネスアカウントメールでなくてもなんとか切り抜けられます。
 
 ## QGISプロジェクトへの参加
 
