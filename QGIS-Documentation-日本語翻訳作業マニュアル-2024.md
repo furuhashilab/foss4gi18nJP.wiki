@@ -55,13 +55,13 @@
 ![スクリーンショット 2024-06-27 092304](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/d2460014-cd2c-42a8-a64f-77b494167878)
 
 
-* QGISプロジェクトに参加します。
+* プロジェクトに参加します。
 
 
 ![スクリーンショット 2024-06-27 092318](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/72294a94-4a0e-445a-af37-b2408fa480a6)
 
 
-* 言語を選択してください。
+* 日本語を選択してください。選択肢が複数ある場合はどれでも大丈夫です。それから、「Join Project」を選択します。
 
 
 ![スクリーンショット 2024-06-27 092421](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/19d6f119-d07f-4457-8c4f-408aef834c99)
