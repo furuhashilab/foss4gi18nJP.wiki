@@ -41,22 +41,22 @@
 ![スクリーンショット 2024-06-27 092218](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/43497786-2f8b-4052-acdb-c2c0758ce9a4)
 
 
-*クリックすると、参加組織を選択する画面に移動します。 検索窓から「QGIS Documantation」等のプロジェクトを検索します。
+* クリックすると、参加組織を選択する画面に移動します。 検索窓から「QGIS Documantation」等のプロジェクトを検索します。
 
 ![スクリーンショット 2024-06-27 092250](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/a484a92d-65be-48aa-85b1-761596542d51)
 
 
-*QGIS Documantationを選択してください！
+* QGIS Documantationを選択してください！
 
 ![スクリーンショット 2024-06-27 092304](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/d2460014-cd2c-42a8-a64f-77b494167878)
 
 
-*QGISプロジェクトに参加します。
+* QGISプロジェクトに参加します。
 
 ![スクリーンショット 2024-06-27 092318](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/72294a94-4a0e-445a-af37-b2408fa480a6)
 
 
-*言語を選択してください。
+* 言語を選択してください。
 
 ![スクリーンショット 2024-06-27 092421](https://github.com/furuhashilab/foss4gi18nJP/assets/134602960/19d6f119-d07f-4457-8c4f-408aef834c99)
 
