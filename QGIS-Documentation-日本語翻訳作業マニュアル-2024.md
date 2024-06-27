@@ -2,7 +2,7 @@
 
 ## このマニュアルの目的
 このマニュアルでは、授業で行う[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)の翻訳を[Transifex](https://www.transifex.com/)を使って行う方法について説明します。
-詳しくはこの[QGIS翻訳マニュアル](https://www.qgis.org/ja/site/getinvolved/translate.html#becoming-translator)に書いてあります！一度目を通しておいてください。
+詳しくはこの[QGIS翻訳マニュアル](https://www.qgis.org/ja/site/getinvolved/translate.html#becoming-translator)に書いてあります！余裕があれば、一度目を通しておいてください。
 
 
 
@@ -21,7 +21,7 @@
 2. 「Sign Up」ボタンをクリックし、必要な情報を入力してアカウントを作成します。Googleアカウントを使うこともできます。GitHub アカウントを紐づけると、ビジネスアカウントメールでなくてもなんとか切り抜けられます。
 
 3. 作成後、メールアドレスの確認を行います。
-※ビジネスアカウント版有料アカウントに誘導される場合があるので、その対処方法を以下に書いてあります。
+※ビジネスアカウント版有料アカウントに誘導される場合があるので、その対処方法とQGISプロジェクトへの参加方法をまとめて以下に書いてあります。
 
 
 
