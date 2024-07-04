@@ -126,7 +126,7 @@
 
 出典:
 
-QGIS Development Team. (2022). *QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)*. Retrieved from [https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)
+QGIS Development Team. (2022). *QGIS Desktopユーザーガイド/マニュアル(QGIS 3.38)*. Retrieved from [https://docs.qgis.org/3.34/ja/docs/user_manual/index.html](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)
 
 Transifex Development Team. (n.d.). *Transifexのウェブサイト*. Retrieved from [https://www.transifex.com/](https://www.transifex.com/)
 
