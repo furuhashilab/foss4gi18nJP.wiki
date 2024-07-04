@@ -1,7 +1,7 @@
 # 応用空間情報学Ⅲ FOSS4Gツールの国際化 日本語翻訳作業ナレッジ
 
 ## このマニュアルの目的
-このマニュアルでは、授業で行う[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.28)](https://docs.qgis.org/3.28/ja/docs/user_manual/introduction/general_tools.html#layers-panel)の翻訳を[Transifex](https://www.transifex.com/)を使って行う方法について説明します。
+このマニュアルでは、授業で行う[QGIS Desktopユーザーガイド/マニュアル(QGIS 3.34)](https://docs.qgis.org/3.34/ja/docs/user_manual/index.html)の翻訳を[Transifex](https://www.transifex.com/)を使って行う方法について説明します。
 詳しくはこの[QGIS翻訳マニュアル](https://www.qgis.org/ja/site/getinvolved/translate.html#becoming-translator)に書いてあります！余裕があれば、一度目を通しておいてください。
 
 
